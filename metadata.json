@@ -1,0 +1,6 @@
+{
+  "name": "Shri Shikharji Travels",
+  "description": "24/7 reliable taxi, Parasnath Railway Station transfers, pilgrimage tours, and outstation cab services in Madhuban, Jharkhand. Rated 4.6/5 across 103+ Google reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
